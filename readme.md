@@ -78,6 +78,7 @@
 - [whatspup](https://github.com/sarfraznawaz2005/whatspup) - WhatsApp chat from commandline/console/cli.
 - [Wbot](https://github.com/vasani-arpit/WBOT) - Configurable Whatsapp auto reply bot.
 - [BrowserGap](https://github.com/dosyago/BrowserGap) - Remote browser webview powered by Headless Chrome.
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 24.57M+ structured CSV datasets across 140+ families via REST API and MCP.
 
 ## Testing
 
