@@ -99,6 +99,7 @@
 - [checkly](https://checklyhq.com) - Monitoring SaaS that uses Puppeteer to check availability and correctness of web pages and apps.
 - [url-to-pdf-api](https://github.com/alvarcarto/url-to-pdf-api) - Web page PDF rendering done right. Self-hosted service for rendering.
 - [browserless](https://github.com/joelgriffith/browserless) - Headless Chrome as a service letting you execute Puppeteer scripts remotely.
+- [StaticBox](https://staticbox.co/staging?ref=awesome_puppeteer) - Hosted Chrome over CDP on a fixed US home IP that keeps cookies and logins across runs for staging and QA checks.
 - [FusionExport](https://www.fusioncharts.com/fusionexport) - Export dashboards or charts to PDF or images. Looks mature.
 - [ProxyCrawl](https://proxycrawl.com) - Headless Chrome as a service.
 - [microlink.io](https://microlink.io) – Turns any site into data.
